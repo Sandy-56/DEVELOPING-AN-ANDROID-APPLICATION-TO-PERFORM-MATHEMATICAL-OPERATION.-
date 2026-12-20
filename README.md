@@ -28,7 +28,7 @@ The platform uses signed two's complement integer arithmetic with int and long p
  MainActivity.java
 
  
-
+```
 package com.example.myapplication;
 
  
@@ -73,13 +73,13 @@ result.setText("Result: " + res); }
 
 }
 
- 
+ ```
 
  
 
  
 
- 
+ ```
 
 activity_main.xml
 
@@ -234,7 +234,7 @@ output.setText(contact);
 }
 
  
-
+```
  
 
  
