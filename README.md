@@ -25,11 +25,9 @@ The platform uses signed two's complement integer arithmetic with int and long p
 
 
 ## PROGRAM:
- MainActivity.java
-
- 
+Main Activity Java
 ```
-package com.example.myapplication;
+package com.example.myapplication3;
 
  
 
@@ -72,17 +70,9 @@ case '/': res = n2 != 0 ? n1 / n2 : 0; break; }
 result.setText("Result: " + res); }
 
 }
-
- ```
-
- 
-
- 
-
- ```
-
-activity_main.xml
-
+```
+Activity Main XML
+```
 <?xml version="1.0" encoding="utf-8"?>
 
  
@@ -135,145 +125,11 @@ android:paddingTop="10dp"/>
 
 </LinearLayout>
 
- 
-
-DEVELOPING-AN-ANDROID-APPLICATION-TO-PERFORM-MATHEMATICAL-OPERATION.Assignment
-DEVELOPING AN ANDROID APPLICATION FOR ADDRESS BOOKURL
-MainActivity.java
-
- 
-
-package com.example.myapplication;
-
- 
-
-import android.os.Bundle;
-
- 
-
-import android.widget.Button;
-
- 
-
-import android.widget.EditText;
-
- 
-
-import android.widget.TextView;
-
- 
-
-import androidx.appcompat.app.AppCompatActivity;
-
- 
-
-public class MainActivity extends AppCompatActivity {
-
- 
-
-EditText name, phone;
-
- 
-
-Button save;
-
- 
-
-TextView output;
-
- 
-
-@Override
-
- 
-
-protected void onCreate(Bundle savedInstanceState) {
-
- 
-
-super.onCreate(savedInstanceState);
-
- 
-
-setContentView(R.layout.activity_main);
-
- 
-
-name = findViewById(R.id.name);
-
- 
-
-phone = findViewById(R.id.phone);
-
- 
-
-save = findViewById(R.id.save);
-
- 
-
-output = findViewById(R.id.output);
-
- 
-
-save.setOnClickListener(v -> {
-
- 
-
-String contact = "Name: " + name.getText().toString() + "\nPhone: " + phone.getText().toString();
-
- 
-
-output.setText(contact);
-
- 
-
-});
-
- 
-
-}
-
- 
 ```
- 
-
- 
-
-activity_main.xml
-
- 
-
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
-
- 
-
-<EditText android:id="@+id/name" android:hint="Enter Name" android:layout_width="match_parent" android:layout_height="wrap_content"/>
-
- 
-
-<EditText android:id="@+id/phone" android:hint="Enter Phone" android:layout_width="match_parent" android:layout_height="wrap_content"
-
-android:inputType="phone"/>
-
- 
-
-<Button android:id="@+id/save" android:text="Save Contact" android:layout_width="match_parent" android:layout_height="wrap_content"/>
-
- 
-
-<TextView android:id="@+id/output" android:paddingTop="16dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
-
-</LinearLayout>
-
- 
-
-}
-
-
 
 ## OUTPUT:
+<img width="1910" height="1022" alt="492864042-c156c3bc-2467-425e-8b27-96b5cbe5c09d" src="https://github.com/user-attachments/assets/e84e9518-d466-4c25-8c5d-6ae67b03d2a5" />
 
-<img width="1920" height="1020" alt="Screenshot 2025-09-18 113238" src="https://github.com/user-attachments/assets/7404ce9b-a049-40c2-b6cd-466d2836005d" />
 
 
 
